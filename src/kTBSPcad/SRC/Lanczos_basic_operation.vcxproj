@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug_Win32|Win32">
+      <Configuration>Debug_Win32</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release_Win32|Win32">
+      <Configuration>Release_Win32</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{FAE74FDF-2196-4222-9FF4-32F263DA0838}</ProjectGuid>
+    <RootNamespace>Lanczos_basic_operation</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Win32|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <UseIntelMKL>Sequential</UseIntelMKL>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Win32|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v120</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <UseIntelMKL>Sequential</UseIntelMKL>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug_Win32|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release_Win32|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Win32|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>..\..\boost_1_58_0_align;C:\Program Files\MATLAB\R2014a\extern\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\Program Files\MATLAB\R2014a\extern\lib\win64\microsoft;$(LibraryPath)</LibraryPath>
+    <ExecutablePath>C:\Program Files\MATLAB\R2014a\bin\win64;$(ExecutablePath)</ExecutablePath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release_Win32|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <IncludePath>..\..\boost_1_58_0_align;C:\Program Files\MATLAB\R2014a\extern\include;$(IncludePath)</IncludePath>
+    <LibraryPath>C:\Program Files\MATLAB\R2014a\extern\lib\win64\microsoft;$(LibraryPath)</LibraryPath>
+    <ExecutablePath>C:\Program Files\MATLAB\R2014a\bin\win64;$(ExecutablePath)</ExecutablePath>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Win32|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>DOING_MEASUREMENT;DISABLE_MPI_ROUTINE;WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories>C:\Program Files\Microsoft HPC Pack 2012\Inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>msmpi.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Program Files\Microsoft HPC Pack 2012\Lib\i386;C:\Program Files\MATLAB\R2014a\extern\lib\win64\microsoft;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release_Win32|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>DOING_MEASUREMENT;DISABLE_MPI_ROUTINE;WIN32;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories>C:\Program Files\Microsoft HPC Pack 2012\Inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>msmpi.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:\Program Files\Microsoft HPC Pack 2012\Lib\i386;C:\Program Files\MATLAB\R2014a\extern\lib\win64\microsoft;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0409</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AtomMapInfo.h" />
+    <ClInclude Include="CommandFileParser.h" />
+    <ClInclude Include="Complex.h" />
+    <ClInclude Include="ConjugateGradientMethod.h" />
+    <ClInclude Include="ContactGroupInfo.h" />
+    <ClInclude Include="csr_double.hpp" />
+    <ClInclude Include="GeometricAtom.h" />
+    <ClInclude Include="GeometricAtomFactory.h" />
+    <ClInclude Include="GeometricCoordination.h" />
+    <ClInclude Include="GeometricDirection.h" />
+    <ClInclude Include="GeometricParameter.h" />
+    <ClInclude Include="GeometricShape.h" />
+    <ClInclude Include="GeometricUnitCell.h" />
+    <ClInclude Include="GeometricUnitCellInfo_cubic.h" />
+    <ClInclude Include="GeometricUnitCellInfo_zincblende.h" />
+    <ClInclude Include="Global.h" />
+    <ClInclude Include="HamiltonianBuilder.h" />
+    <ClInclude Include="IGeometricUnitCellInfo.h" />
+    <ClInclude Include="LanczosLaunching.h" />
+    <ClInclude Include="LanczosMethod.h" />
+    <ClInclude Include="LanczosResultAudit.h" />
+    <ClInclude Include="Lanczos_basic_operation.h" />
+    <ClInclude Include="Lanczos_basic_operationDlg.h" />
+    <ClInclude Include="MaterialParam.h" />
+    <ClInclude Include="MatrixOperation.h" />
+    <ClInclude Include="MeterialParameterSetting.h" />
+    <ClInclude Include="MPIManager.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="Solver.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TBMS_Solver.h" />
+    <ClInclude Include="TimeMeasurement.h" />
+    <ClInclude Include="TwoCenterl.h" />
+    <ClInclude Include="Utility.h" />
+    <ClInclude Include="ZincblendeParam.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CommandFileParser.cpp" />
+    <ClCompile Include="Complex.cpp" />
+    <ClCompile Include="ConjugateGradientMethod.cpp" />
+    <ClCompile Include="csr_double.cpp" />
+    <ClCompile Include="GeometricAtom.cpp" />
+    <ClCompile Include="GeometricAtomFactory.cpp" />
+    <ClCompile Include="GeometricCoordination.cpp" />
+    <ClCompile Include="GeometricDirection.cpp" />
+    <ClCompile Include="GeometricShape.cpp" />
+    <ClCompile Include="GeometricUnitCell.cpp" />
+    <ClCompile Include="GeometricUnitCellInfo_cubic.cpp" />
+    <ClCompile Include="GeometricUnitCellInfo_zincblende.cpp" />
+    <ClCompile Include="HamiltonianBuilder.cpp" />
+    <ClCompile Include="IGeometricUnitCellInfo.cpp" />
+    <ClCompile Include="LanczosLaunching.cpp" />
+    <ClCompile Include="LanczosMethod.cpp" />
+    <ClCompile Include="LanczosResultAudit.cpp" />
+    <ClCompile Include="Lanczos_basic_operation.cpp" />
+    <ClCompile Include="Lanczos_basic_operationDlg.cpp" />
+    <ClCompile Include="MaterialParam.cpp" />
+    <ClCompile Include="MatrixOperation.cpp" />
+    <ClCompile Include="MeterialParameterSetting.cpp" />
+    <ClCompile Include="MPIManager.cpp" />
+    <ClCompile Include="Solver.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug_Win32|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release_Win32|Win32'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TBMS_Solver.cpp" />
+    <ClCompile Include="TimeMeasurement.cpp" />
+    <ClCompile Include="TwoCenterl.cpp" />
+    <ClCompile Include="Utility.cpp" />
+    <ClCompile Include="ZincblendeParam.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Lanczos_basic_operation.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\Lanczos_basic_operation.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\Lanczos_basic_operation.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="Lanczos_basic_operation.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

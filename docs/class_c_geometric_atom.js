@@ -1,0 +1,66 @@
+var class_c_geometric_atom =
+[
+    [ "ATOM_TYPE", "class_c_geometric_atom.html#a2fdfaf48289b74c5fe40ae6dcadd680d", [
+      [ "A", "class_c_geometric_atom.html#a2fdfaf48289b74c5fe40ae6dcadd680da50e0aa73ce9022fa24fb2de4043aec02", null ],
+      [ "C", "class_c_geometric_atom.html#a2fdfaf48289b74c5fe40ae6dcadd680da0fbfa000f3fad83c05823a82c26cfc27", null ]
+    ] ],
+    [ "COUPLING_TYPE", "class_c_geometric_atom.html#a327a724ce0d8358c51d6642eb0f09e86", [
+      [ "NORMAL_CP", "class_c_geometric_atom.html#a327a724ce0d8358c51d6642eb0f09e86a2c90e40e09f19cd63191c1d7b81bb277", null ],
+      [ "PERIODIC_CP", "class_c_geometric_atom.html#a327a724ce0d8358c51d6642eb0f09e86af03e4098986e9345c7fac476bf4aec9c", null ]
+    ] ],
+    [ "NEIGHOR_RELATION", "class_c_geometric_atom.html#af0b2279ab33a71f8732c2d9d0f67faaa", [
+      [ "A2C", "class_c_geometric_atom.html#af0b2279ab33a71f8732c2d9d0f67faaaaae03f9984c6ed0278354b581f1c60583", null ],
+      [ "C2A", "class_c_geometric_atom.html#af0b2279ab33a71f8732c2d9d0f67faaaaaec2daac27aacf2b0f83fb483b7d2cd6", null ]
+    ] ],
+    [ "PERIODIC_DIRECTION", "class_c_geometric_atom.html#a6cfc229af110ba1c44fd8cadded5d0f7", [
+      [ "NONE", "class_c_geometric_atom.html#a6cfc229af110ba1c44fd8cadded5d0f7a1dbc902a1c5ae9a4355d5fa2198fa546", null ],
+      [ "X_DIRECTION", "class_c_geometric_atom.html#a6cfc229af110ba1c44fd8cadded5d0f7aee4e0e9e066f29f90987339f63c6d281", null ],
+      [ "Y_DIRECTION", "class_c_geometric_atom.html#a6cfc229af110ba1c44fd8cadded5d0f7a8391baf296f248972617f1d01728f22e", null ],
+      [ "Z_DIRECTION", "class_c_geometric_atom.html#a6cfc229af110ba1c44fd8cadded5d0f7a2ffe32519cbac805313de44ec2000a7c", null ]
+    ] ],
+    [ "CGeometricAtom", "class_c_geometric_atom.html#affda513703b9a6f60c0463d6c4dabfc7", null ],
+    [ "~CGeometricAtom", "class_c_geometric_atom.html#a23959d5bbf88a40de6c97ce6b57f761c", null ],
+    [ "AddPeridoicDirection", "class_c_geometric_atom.html#a4cdc159c57dd0ca8c270b21700587ca5", null ],
+    [ "GetCoordination", "class_c_geometric_atom.html#aa2542eade95eccb891df2a1c56213063", null ],
+    [ "GetDomainMaterialNumber", "class_c_geometric_atom.html#a307704e1f9ae9a5b6d3bc44c76cf20e2", null ],
+    [ "GetDomainNumber", "class_c_geometric_atom.html#ad866bc2442d90d4f03831acb0f49e829", null ],
+    [ "GetID", "class_c_geometric_atom.html#adc7c819e25daf5661c3b4f1a5cf5e359", null ],
+    [ "GetMaterialMaterialNumber", "class_c_geometric_atom.html#ac200712151a1b1da12eba457fff4e9d4", null ],
+    [ "GetMaterialNumber", "class_c_geometric_atom.html#aef8c98573b33a899f58434d596ca41f1", null ],
+    [ "GetNeighborAtomID", "class_c_geometric_atom.html#a1ed8e21f06e9bf60ef961f557c02356d", null ],
+    [ "GetNeighborCoordination", "class_c_geometric_atom.html#ad15b025c5cd0ea7ebfc90c5f84398185", null ],
+    [ "GetNeighborCount", "class_c_geometric_atom.html#abc7f99cf9aa8d87320eaefe3381cf9e2", null ],
+    [ "GetNeighborPeriodicDirection", "class_c_geometric_atom.html#a589a57174a156f997b18ec3db8eecaf4", null ],
+    [ "GetPeriodicDirection", "class_c_geometric_atom.html#a7dddcbdacc8464d0e88c7ed43f353e2e", null ],
+    [ "GetType", "class_c_geometric_atom.html#ab341057a1ba095e88c76499bbb289809", null ],
+    [ "IsPeriodicAtom", "class_c_geometric_atom.html#a4fca008b0c77dc772bd535fb56fc30f6", null ],
+    [ "IsPeriodicCoupling", "class_c_geometric_atom.html#a875c9f066432bfeb76e34077717c04cc", null ],
+    [ "SetCoordination", "class_c_geometric_atom.html#ace8d2013d703c171ebddda421cf6ca1e", null ],
+    [ "SetCoordination", "class_c_geometric_atom.html#a0e3d8dea925a34e66460bd0f989b7566", null ],
+    [ "SetCoordination", "class_c_geometric_atom.html#a35d58379a0df7c8fbe66dec2a0281757", null ],
+    [ "SetDomainMaterial", "class_c_geometric_atom.html#a4b2d245fc307e025f31e67eefbd77881", null ],
+    [ "SetDomainNumber", "class_c_geometric_atom.html#aa1bdd379466263e872421d01d1f57db9", null ],
+    [ "SetID", "class_c_geometric_atom.html#a497784acf1c7528a7ea452a84348545d", null ],
+    [ "SetMaterial", "class_c_geometric_atom.html#ab9fab8f4452d81986c8b12bb4d59e71c", null ],
+    [ "SetNeighbor", "class_c_geometric_atom.html#af3b6af6ef0ab89f5b1f5cb737785fa6b", null ],
+    [ "SetNeighborNumber", "class_c_geometric_atom.html#aa519ca1f15e4c0bf62f8323d94eea920", null ],
+    [ "SetPeriodic", "class_c_geometric_atom.html#afb278fbac1b460984c93af3e0ce09174", null ],
+    [ "SetPeriodicDirection", "class_c_geometric_atom.html#a7b58bb7c68f66f1f1bb2ce4e6f9b831e", null ],
+    [ "SetRatio", "class_c_geometric_atom.html#aa11c80b0704d4ba457bae4b13bbd9629", null ],
+    [ "SetType", "class_c_geometric_atom.html#af514f7bdc008b72122502077429ac6fb", null ],
+    [ "ShiftID", "class_c_geometric_atom.html#a391116575823d0488a6db2c052e63267", null ],
+    [ "m_AtomType", "class_c_geometric_atom.html#a8a4f27f581d35425286d3ee9f0684616", null ],
+    [ "m_bPeriodic", "class_c_geometric_atom.html#aa0f401f5df15592b2c8c37de1113d543", null ],
+    [ "m_coordination", "class_c_geometric_atom.html#afffab6e58aebb46f3618eb91578f2df3", null ],
+    [ "m_DomainMaterialNumber", "class_c_geometric_atom.html#ac34c5858c313f8282a84b6cdb0f27ec6", null ],
+    [ "m_fAtomID", "class_c_geometric_atom.html#a3fa197fde84180b7e6143dacf47af3a0", null ],
+    [ "m_MaterialNumber", "class_c_geometric_atom.html#afc983e83dbe224208cdc2338e2121cba", null ],
+    [ "m_nDomainNumber", "class_c_geometric_atom.html#a463e5f273db9153e3614c57d51f5f4e6", null ],
+    [ "m_periodicDirection", "class_c_geometric_atom.html#ab0f181df5bbc999834cb0dea5432be5e", null ],
+    [ "m_snNeighborNumber", "class_c_geometric_atom.html#ac5c0c0a20a113c11c97eb7b45a65294d", null ],
+    [ "m_vectCouplingType", "class_c_geometric_atom.html#a99756f5a11da0e90a06de014e9df6fe6", null ],
+    [ "m_vectNeighbor", "class_c_geometric_atom.html#ae55819ebe41bdd7f1cdc6a47f932ef61", null ],
+    [ "m_vectNeighborCoordination", "class_c_geometric_atom.html#a4301e29933f1e4c9bbcc6dd488952b6d", null ],
+    [ "m_vectNeighborMaterial", "class_c_geometric_atom.html#a38efeba4ec72df243be159f1d6140fb2", null ],
+    [ "m_vectNeighborPeriodicDirection", "class_c_geometric_atom.html#a42baaa050abcf51c187496f4875714bf", null ]
+];

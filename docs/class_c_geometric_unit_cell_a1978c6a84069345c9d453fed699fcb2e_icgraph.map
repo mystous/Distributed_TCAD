@@ -1,0 +1,4 @@
+<map id="CGeometricUnitCell::GetID" name="CGeometricUnitCell::GetID">
+<area shape="rect" id="node2" href="$class_c_geometric_unit_cell.html#a9a801ac763ca00e0016cc334e6b2ec0f" title="Build neighbor information to each atom. " alt="" coords="189,5,363,47"/>
+<area shape="rect" id="node3" href="$class_c_geometric_unit_cell.html#a19c718e5287f932dc1cf62e00f6d0b90" title="Return atom in unitcell by atom ID. " alt="" coords="201,71,351,112"/>
+</map>

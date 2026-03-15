@@ -1,0 +1,11 @@
+<map id="CMatrixOperation::VVDot" name="CMatrixOperation::VVDot">
+<area shape="rect" id="node2" href="$class_c_m_p_i_manager.html#a220129439badb27d135abd1ac5f63d42" title="Do all reduce function with CKNComplex. " alt="" coords="223,129,437,156"/>
+<area shape="rect" id="node7" href="$class_c_complex.html#ac014e977df115b7f05fbb3dff5a5d25f" title="Set Complex number using real part and imaginary part. " alt="" coords="506,224,713,251"/>
+<area shape="rect" id="node10" href="$class_c_matrix_operation_1_1_c_vector.html#af5ffd8b4db9c7a229ce9834c72d8734d" title="Return Vector elements size. " alt="" coords="241,261,419,302"/>
+<area shape="rect" id="node3" href="$class_c_complex.html#a86c8b747e8d381396e94a4f8bc5f2a88" title="Get real part. " alt="" coords="518,5,701,32"/>
+<area shape="rect" id="node4" href="$class_c_complex.html#a6a441ae25d5971fa2b728879564901a7" title="Get imaginary part. " alt="" coords="503,56,715,83"/>
+<area shape="rect" id="node5" href="$class_c_time_measurement.html#a60d16bf6b96e748d6af15bbfd1e85a5f" title="Measurement start for part. " alt="" coords="497,107,722,149"/>
+<area shape="rect" id="node6" href="$class_c_time_measurement.html#a9509363405fcefcfe9d0fc6fa419dbe4" title="Measurement end for part. " alt="" coords="485,173,733,200"/>
+<area shape="rect" id="node8" href="$class_c_complex.html#aaea7bdb89a63df7aa0082e8eeb6b95d8" title="Set imagenary part. " alt="" coords="781,199,992,225"/>
+<area shape="rect" id="node9" href="$class_c_complex.html#a80d724db82810686d635acb66e44431b" title="Set real part. " alt="" coords="796,249,977,276"/>
+</map>

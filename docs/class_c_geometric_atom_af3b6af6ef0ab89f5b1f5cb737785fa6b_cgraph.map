@@ -1,0 +1,7 @@
+<map id="CGeometricAtom::SetNeighbor" name="CGeometricAtom::SetNeighbor">
+<area shape="rect" id="node2" href="$class_c_geometric_atom.html#aa2542eade95eccb891df2a1c56213063" title="CGeometricAtom::GetCoordination" alt="" coords="255,5,477,32"/>
+<area shape="rect" id="node3" href="$class_c_geometric_atom.html#adc7c819e25daf5661c3b4f1a5cf5e359" title="CGeometricAtom::GetID" alt="" coords="285,56,447,83"/>
+<area shape="rect" id="node4" href="$class_c_geometric_atom.html#aef8c98573b33a899f58434d596ca41f1" title="Get atom typpe. " alt="" coords="267,107,465,149"/>
+<area shape="rect" id="node5" href="$class_c_geometric_atom.html#a7dddcbdacc8464d0e88c7ed43f353e2e" title="Adding periodic direction. " alt="" coords="267,173,465,214"/>
+<area shape="rect" id="node6" href="$class_c_geometric_atom.html#a4fca008b0c77dc772bd535fb56fc30f6" title="Set atom is periodic. " alt="" coords="257,239,475,265"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="CGeometricShape::Deserialize" name="CGeometricShape::Deserialize">
+<area shape="rect" id="node2" href="$class_c_geometric_unit_cell.html#ad8cf1bea8dfba488a4eee05027d9302d" title="Convert double buffer to unit cell data. " alt="" coords="253,115,389,156"/>
+<area shape="rect" id="node3" href="$class_c_geometric_atom_factory.html#a88d4b6fb60e43b55f8424c327fc3563d" title="CGeometricAtomFactory\l::GetAtomCountInUnitcell" alt="" coords="464,5,633,47"/>
+<area shape="rect" id="node11" href="$class_c_geometric_unit_cell.html#a7670b6244de3585154ca083e93a9234e" title="CGeometricUnitCell\l::SetID" alt="" coords="253,180,389,221"/>
+<area shape="rect" id="node4" href="$class_c_geometric_atom.html#a497784acf1c7528a7ea452a84348545d" title="Set atom ID. " alt="" coords="467,71,630,98"/>
+<area shape="rect" id="node5" href="$class_c_geometric_atom.html#af514f7bdc008b72122502077429ac6fb" title="Set atom information. " alt="" coords="459,122,638,149"/>
+<area shape="rect" id="node6" href="$class_c_geometric_atom.html#afb278fbac1b460984c93af3e0ce09174" title="CGeometricAtom::SetPeriodic" alt="" coords="450,173,647,199"/>
+<area shape="rect" id="node7" href="$class_c_geometric_atom.html#ace8d2013d703c171ebddda421cf6ca1e" title="Get atom coordination. " alt="" coords="437,223,660,250"/>
+<area shape="rect" id="node10" href="$class_c_geometric_atom.html#a7b58bb7c68f66f1f1bb2ce4e6f9b831e" title="CGeometricAtom::SetPeriodic\lDirection" alt="" coords="450,275,647,316"/>
+<area shape="rect" id="node8" href="$class_c_geometric_coordination.html#abfa8f0e687d7fc0a1e61a04c8e41167c" title="CGeometricCoordination\l::GetCoordinationAll" alt="" coords="919,216,1081,257"/>
+<area shape="rect" id="node9" href="$class_c_geometric_coordination.html#a141b11e2442fb92b4a870b230c9df736" title="Get coordination with double buffer. " alt="" coords="708,257,871,299"/>
+</map>

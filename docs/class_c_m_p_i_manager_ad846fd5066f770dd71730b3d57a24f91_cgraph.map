@@ -1,0 +1,5 @@
+<map id="CMPIManager::ExchangeCommand" name="CMPIManager::ExchangeCommand">
+<area shape="rect" id="node2" href="$class_c_m_p_i_manager.html#a88b2598b8ec14c113b7314f9fabb6f35" title="Broadcst boolean value. " alt="" coords="283,35,493,61"/>
+<area shape="rect" id="node3" href="$class_c_time_measurement.html#a9509363405fcefcfe9d0fc6fa419dbe4" title="Measurement end for part. " alt="" coords="541,5,789,32"/>
+<area shape="rect" id="node4" href="$class_c_time_measurement.html#a60d16bf6b96e748d6af15bbfd1e85a5f" title="Measurement start for part. " alt="" coords="553,57,778,98"/>
+</map>

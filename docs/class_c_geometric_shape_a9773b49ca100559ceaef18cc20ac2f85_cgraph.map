@@ -1,0 +1,6 @@
+<map id="CGeometricShape::CGeometricShape" name="CGeometricShape::CGeometricShape">
+<area shape="rect" id="node2" href="$class_c_geometric_shape.html#a83b4205557f64760a23ed418297cab17" title="Initialize Shape variable. " alt="" coords="259,70,449,97"/>
+<area shape="rect" id="node3" href="$class_c_geometric_coordination.html#a141b11e2442fb92b4a870b230c9df736" title="Get coordination with double buffer. " alt="" coords="497,29,660,71"/>
+<area shape="rect" id="node5" href="$class_c_geometric_direction.html#a65ea4a7249d3043830de8a2b594fb5dd" title="Set direciton information. " alt="" coords="507,95,650,136"/>
+<area shape="rect" id="node4" href="$class_c_geometric_coordination.html#abfa8f0e687d7fc0a1e61a04c8e41167c" title="CGeometricCoordination\l::GetCoordinationAll" alt="" coords="708,29,871,71"/>
+</map>

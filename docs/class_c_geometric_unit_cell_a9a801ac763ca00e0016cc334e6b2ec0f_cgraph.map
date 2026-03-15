@@ -1,0 +1,18 @@
+<map id="CGeometricUnitCell::BuildNeighborInformation" name="CGeometricUnitCell::BuildNeighborInformation">
+<area shape="rect" id="node2" href="$class_c_geometric_unit_cell.html#ae1d08ceef32a9669f99e1f2b77c38538" title="Finding neighbor in same unit cell. " alt="" coords="240,123,416,165"/>
+<area shape="rect" id="node5" href="$class_c_geometric_atom.html#ab341057a1ba095e88c76499bbb289809" title="CGeometricAtom::GetType" alt="" coords="489,5,667,32"/>
+<area shape="rect" id="node6" href="$class_c_geometric_unit_cell.html#a67d1902a7fc1a4c1e56bdf4bb8cf53b6" title="Checking neighbor with rule. " alt="" coords="497,239,659,281"/>
+<area shape="rect" id="node8" href="$class_c_geometric_atom.html#a1ed8e21f06e9bf60ef961f557c02356d" title="Get neighbor atom count. " alt="" coords="737,363,939,405"/>
+<area shape="rect" id="node11" href="$class_c_geometric_atom.html#af3b6af6ef0ab89f5b1f5cb737785fa6b" title="Set neighbor information. " alt="" coords="477,188,679,215"/>
+<area shape="rect" id="node16" href="$class_c_geometric_unit_cell.html#a1978c6a84069345c9d453fed699fcb2e" title="Set unit cell ID. " alt="" coords="260,357,396,398"/>
+<area shape="rect" id="node17" href="$class_c_geometric_atom.html#abc7f99cf9aa8d87320eaefe3381cf9e2" title="CGeometricAtom::GetNeighbor\lCount" alt="" coords="227,422,429,463"/>
+<area shape="rect" id="node3" href="$class_c_geometric_unit_cell.html#aefa60fc551dfef3964fffa1fdbec9b6a" title="CGeometricUnitCell\l::GetSubElementSize" alt="" coords="504,57,652,98"/>
+<area shape="rect" id="node4" href="$class_c_geometric_unit_cell.html#aefb25573ad8d56a007993516ef2e803b" title="Get atom count in unit cell. " alt="" coords="510,122,646,163"/>
+<area shape="rect" id="node7" href="$class_c_geometric_atom.html#aa2542eade95eccb891df2a1c56213063" title="CGeometricAtom::GetCoordination" alt="" coords="727,247,949,273"/>
+<area shape="rect" id="node9" href="$class_c_geometric_coordination.html#aa5a5afc3763ba8b7a04498858aabd752" title="To offset coordination. " alt="" coords="757,298,919,339"/>
+<area shape="rect" id="node10" href="$class_c_geometric_coordination.html#aeda92214b2c9ab32ddd955e6556c12b0" title="Get coordination specific axis. " alt="" coords="997,298,1160,339"/>
+<area shape="rect" id="node12" href="$class_c_geometric_atom.html#adc7c819e25daf5661c3b4f1a5cf5e359" title="CGeometricAtom::GetID" alt="" coords="757,64,919,91"/>
+<area shape="rect" id="node13" href="$class_c_geometric_atom.html#aef8c98573b33a899f58434d596ca41f1" title="Get atom typpe. " alt="" coords="739,115,937,157"/>
+<area shape="rect" id="node14" href="$class_c_geometric_atom.html#a7dddcbdacc8464d0e88c7ed43f353e2e" title="Adding periodic direction. " alt="" coords="739,181,937,222"/>
+<area shape="rect" id="node15" href="$class_c_geometric_atom.html#a4fca008b0c77dc772bd535fb56fc30f6" title="Set atom is periodic. " alt="" coords="729,13,947,40"/>
+</map>

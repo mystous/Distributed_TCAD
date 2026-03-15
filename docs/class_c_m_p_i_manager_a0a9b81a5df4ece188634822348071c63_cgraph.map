@@ -1,0 +1,6 @@
+<map id="CMPIManager::MergeVectorOptimal" name="CMPIManager::MergeVectorOptimal">
+<area shape="rect" id="node2" href="$class_c_m_p_i_manager.html#a80eb012f03f6264be589fc01438d3ebc" title="Get Current node&#39;s rank load balancing number. " alt="" coords="263,5,465,47"/>
+<area shape="rect" id="node3" href="$class_c_m_p_i_manager.html#ab925837bd5ef488e25ffb9f30022056a" title="CMPIManager::GetLoadBalance\lCount" alt="" coords="260,71,468,112"/>
+<area shape="rect" id="node4" href="$class_c_time_measurement.html#a9509363405fcefcfe9d0fc6fa419dbe4" title="Measurement end for part. " alt="" coords="240,137,488,163"/>
+<area shape="rect" id="node5" href="$class_c_time_measurement.html#a60d16bf6b96e748d6af15bbfd1e85a5f" title="Measurement start for part. " alt="" coords="251,188,477,229"/>
+</map>

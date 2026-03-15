@@ -1,0 +1,6 @@
+<map id="CGeometricUnitCell::IsMachedNeighborRule" name="CGeometricUnitCell::IsMachedNeighborRule">
+<area shape="rect" id="node2" href="$class_c_geometric_atom.html#aa2542eade95eccb891df2a1c56213063" title="CGeometricAtom::GetCoordination" alt="" coords="216,5,439,32"/>
+<area shape="rect" id="node3" href="$class_c_geometric_atom.html#a1ed8e21f06e9bf60ef961f557c02356d" title="Get neighbor atom count. " alt="" coords="226,57,429,98"/>
+<area shape="rect" id="node4" href="$class_c_geometric_coordination.html#aa5a5afc3763ba8b7a04498858aabd752" title="To offset coordination. " alt="" coords="246,122,409,163"/>
+<area shape="rect" id="node5" href="$class_c_geometric_coordination.html#aeda92214b2c9ab32ddd955e6556c12b0" title="Get coordination specific axis. " alt="" coords="487,122,649,163"/>
+</map>

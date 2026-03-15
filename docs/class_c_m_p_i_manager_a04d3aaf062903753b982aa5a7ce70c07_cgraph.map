@@ -1,0 +1,7 @@
+<map id="CMPIManager::SendVectorSync" name="CMPIManager::SendVectorSync">
+<area shape="rect" id="node2" href="$class_c_m_p_i_manager.html#ada598c9582dc8e715962a04db46e0acb" title="Sending buffer for double data array with sync. " alt="" coords="264,56,509,83"/>
+<area shape="rect" id="node6" href="$class_c_matrix_operation_1_1_c_vector.html#a695d54ec1b2e00d4a128587f80f38a10" title="Serialize vector. " alt="" coords="297,107,476,149"/>
+<area shape="rect" id="node3" href="$class_c_m_p_i_manager.html#a39c93aecb3838efce9e710607115925f" title="CMPIManager::GetCurrentRank" alt="" coords="579,5,784,32"/>
+<area shape="rect" id="node4" href="$class_c_time_measurement.html#a9509363405fcefcfe9d0fc6fa419dbe4" title="Measurement end for part. " alt="" coords="557,56,805,83"/>
+<area shape="rect" id="node5" href="$class_c_time_measurement.html#a60d16bf6b96e748d6af15bbfd1e85a5f" title="Measurement start for part. " alt="" coords="569,107,794,149"/>
+</map>

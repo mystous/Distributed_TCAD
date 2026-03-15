@@ -1,0 +1,16 @@
+var searchData=
+[
+  ['bcalculateeigenvectors',['bCalculateEigenVectors',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#aaf1be9d6d3be8a80c666886cee7ef604',1,'CCommandFileParser::INPUT_CMD_PARAM::bCalculateEigenVectors()'],['../struct_c_lanczos_launching_1_1_l_a_n_c_z_o_s___p_a_r_a_m.html#a47c5d25c6323eb5a8f9230263788fc97',1,'CLanczosLaunching::LANCZOS_PARAM::bCalculateEigenVectors()']]],
+  ['bcalculatewavefunction',['bCalculateWaveFunction',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#a89d3ff6de0cbc3f37218957410e5162d',1,'CCommandFileParser::INPUT_CMD_PARAM::bCalculateWaveFunction()'],['../struct_c_lanczos_launching_1_1_l_a_n_c_z_o_s___p_a_r_a_m.html#a4a4bc9bfdc04da454dd3c9ff98ee5d2f',1,'CLanczosLaunching::LANCZOS_PARAM::bCalculateWaveFunction()']]],
+  ['bconsiderboundarycondition',['bConsiderBoundaryCondition',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#adc701e5b155ee114d183d89d49841042',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bconsiderneumannboundarycondition',['bConsiderNeumannBoundaryCondition',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#a078dd7554ee45bc741ca28f54c2abb66',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bdoselectivereorthogonalization',['bDoSelectiveReorthogonalization',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#ae7d3b7014437233b3e540e9e695e31eb',1,'CCommandFileParser::INPUT_CMD_PARAM::bDoSelectiveReorthogonalization()'],['../struct_c_lanczos_launching_1_1_l_a_n_c_z_o_s___p_a_r_a_m.html#a090e4fc08a5dc53cfcf107d4bb386e95',1,'CLanczosLaunching::LANCZOS_PARAM::bDoSelectiveReorthogonalization()']]],
+  ['bmappingzbtocb',['bMappingZBtoCB',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#ad0cab46f37baf330c0f34337fd0dbf97',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bneedrotate',['bNeedRotate',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#ac087cf58ebdd19a5d883480570515998',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bsavecontactbiasvector',['bSaveContactBiasVector',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#af73055e0d02c6fea51a0bdc95b394711',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bsavehamiltonian',['bSaveHamiltonian',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#a8e94103b0cf7b64ca73e9239b816992c',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bsavemapfile',['bSaveMapFile',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#aef437c3cdd641a1d9fa0a40401643910',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bsaveresulttofile',['bSaveResultToFile',['../struct_c_lanczos_launching_1_1_l_a_n_c_z_o_s___p_a_r_a_m.html#a1186d98fa8f81662940fca3a63709ef8',1,'CLanczosLaunching::LANCZOS_PARAM']]],
+  ['bsavewavevector',['bSaveWaveVector',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#afd5b57a0f3efe957bc2ea99441542dab',1,'CCommandFileParser::INPUT_CMD_PARAM']]],
+  ['bsortbeforecsrbuilding',['bSortBeforeCSRBuilding',['../struct_c_command_file_parser_1_1_i_n_p_u_t___c_m_d___p_a_r_a_m.html#a5993a0e6c66c548bee5d5830c3e15966',1,'CCommandFileParser::INPUT_CMD_PARAM']]]
+];

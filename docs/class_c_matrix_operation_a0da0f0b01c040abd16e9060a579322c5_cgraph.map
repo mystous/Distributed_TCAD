@@ -1,0 +1,7 @@
+<map id="CMatrixOperation::BuildCSRFromOneDimArray" name="CMatrixOperation::BuildCSRFromOneDimArray">
+<area shape="rect" id="node2" href="$class_c_matrix_operation_1_1_c_c_s_r.html#a3f4e146418a48f23357a27d7cc05cc9c" title="Allocating memory for class member variable. " alt="" coords="271,5,437,47"/>
+<area shape="rect" id="node3" href="$class_c_matrix_operation_1_1_c_c_s_r.html#a51a49889b236e598aad8e313b6eb900b" title="Insert end index of none zero value index. " alt="" coords="271,71,437,112"/>
+<area shape="rect" id="node4" href="$class_c_matrix_operation_1_1_c_c_s_r.html#a53deabdc35029f213a93d48ceca60527" title="Saving none zero value. " alt="" coords="271,136,437,177"/>
+<area shape="rect" id="node5" href="$class_c_matrix_operation_1_1_c_c_s_r.html#a6af0a2c68e37ef4fa803c8fa8741a262" title="Settting column size of matrix. " alt="" coords="271,201,437,243"/>
+<area shape="rect" id="node6" href="$class_c_matrix_operation_1_1_c_c_s_r.html#a08e1135e5697da5e6a54314adaa3dfbb" title="Settting row size of matrix. " alt="" coords="271,267,437,308"/>
+</map>

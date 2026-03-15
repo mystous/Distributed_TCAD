@@ -1,0 +1,19 @@
+var searchData=
+[
+  ['rangechecking',['RangeChecking',['../class_c_lanczos_method.html#a849efe0c27bb1fc321aecd1b28389c73',1,'CLanczosMethod']]],
+  ['recalcuwavefunction',['RecalcuWaveFunction',['../class_c_lanczos_method.html#a8b5b0198c26ac0a58bd9232f9890c3dd',1,'CLanczosMethod']]],
+  ['receivedoublebuffersync',['ReceiveDoubleBufferSync',['../class_c_m_p_i_manager.html#af46dbb328da74825a55e33e50d4c5fcd',1,'CMPIManager']]],
+  ['receivevectorsync',['ReceiveVectorSync',['../class_c_m_p_i_manager.html#a10d054ddfa5c2ce2b59e7df60b103cd9',1,'CMPIManager']]],
+  ['refillperiodicbinding',['RefillPeriodicBinding',['../class_c_geometric_shape.html#a02398d445f812580f9a9952499d088b1',1,'CGeometricShape']]],
+  ['releaseresult',['ReleaseResult',['../class_c_lanczos_method.html#a7311f1f119b6d76fb8f3939c04fa567a',1,'CLanczosMethod']]],
+  ['reorthogonalizationvector',['ReorthogonalizationVector',['../class_c_matrix_operation_1_1_c_vector.html#a0d745e778775d58cab6c37d86a078e7a',1,'CMatrixOperation::CVector']]],
+  ['resetperiodicbinding',['ResetPeriodicBinding',['../class_c_hamiltonian_builder.html#a2e6c4aa540c33357be03dbe0179eea65',1,'CHamiltonianBuilder']]],
+  ['resetsubelementid',['ResetSubElementID',['../class_c_geometric_unit_cell.html#ae63dbb842d4c262ca5ee5fa162bacffb',1,'CGeometricUnitCell']]],
+  ['resetvalue',['ResetValue',['../class_c_matrix_operation_1_1_c_vector.html#a8a9cf9c45a728e2e5f223ee39196af0e',1,'CMatrixOperation::CVector']]],
+  ['resultcompare',['ResultCompare',['../class_c_lanczos_method.html#a2e696f30a85be61339ae0583136c301b',1,'CLanczosMethod']]],
+  ['rotate',['Rotate',['../class_c_geometric_coordination.html#a8c1e0bc40040768bdb15c7deeb385ae9',1,'CGeometricCoordination']]],
+  ['rotateaxis',['RotateAxis',['../class_i_geometric_unit_cell_info.html#a8fa4f3052ce26f9543414d3cb1d090b7',1,'IGeometricUnitCellInfo']]],
+  ['rotatematrix',['RotateMatrix',['../class_c_geometric_shape.html#a2e3df1c91a23dacfbc16401df2088719',1,'CGeometricShape']]],
+  ['rotateneighbor',['RotateNeighbor',['../class_i_geometric_unit_cell_info.html#a533a11e532cead113b79ff6cb219ec94',1,'IGeometricUnitCellInfo']]],
+  ['rotatetransmatrixfor10band',['RotateTransMatrixFor10Band',['../class_c_hamiltonian_builder.html#a69441e0f082012e4d10b48a794bd75c1',1,'CHamiltonianBuilder']]]
+];

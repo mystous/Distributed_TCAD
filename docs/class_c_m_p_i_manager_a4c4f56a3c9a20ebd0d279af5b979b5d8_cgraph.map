@@ -1,0 +1,6 @@
+<map id="CMPIManager::InitCommunicationBufferMetric" name="CMPIManager::InitCommunicationBufferMetric">
+<area shape="rect" id="node2" href="$class_c_m_p_i_manager.html#ab925837bd5ef488e25ffb9f30022056a" title="CMPIManager::GetLoadBalance\lCount" alt="" coords="292,5,500,47"/>
+<area shape="rect" id="node3" href="$class_c_m_p_i_manager.html#a386bd505d5e27b1eafebafa3aea3c1ee" title="CMPIManager::GetTotalNode\lCount" alt="" coords="301,71,491,112"/>
+<area shape="rect" id="node4" href="$class_c_time_measurement.html#a9509363405fcefcfe9d0fc6fa419dbe4" title="Measurement end for part. " alt="" coords="272,137,520,163"/>
+<area shape="rect" id="node5" href="$class_c_time_measurement.html#a60d16bf6b96e748d6af15bbfd1e85a5f" title="Measurement start for part. " alt="" coords="283,188,509,229"/>
+</map>

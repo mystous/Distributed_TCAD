@@ -1,0 +1,26 @@
+var class_i_geometric_unit_cell_info =
+[
+    [ "IGeometricUnitCellInfo", "class_i_geometric_unit_cell_info.html#a94e2faa5d170f6375a84df0792ca8067", null ],
+    [ "~IGeometricUnitCellInfo", "class_i_geometric_unit_cell_info.html#ab6307ddab00461fed20031c4a964f7d8", null ],
+    [ "GetA2CNeighborCount", "class_i_geometric_unit_cell_info.html#a90a339bd30cc42ddfb5c83966a6cc4db", null ],
+    [ "GetAnionCount", "class_i_geometric_unit_cell_info.html#afce80f0adaedb07b9c6706d7ef80af4c", null ],
+    [ "GetAtomCoordination", "class_i_geometric_unit_cell_info.html#aa5ecb8284e15d3ea69f94ec5f32e19f5", null ],
+    [ "GetC2ANeighborCount", "class_i_geometric_unit_cell_info.html#ae13abd0047bbb3b4fae2d3794ff1f14a", null ],
+    [ "GetCationCount", "class_i_geometric_unit_cell_info.html#a8caae890571fbaa4625d94784de32db1", null ],
+    [ "GetNeighborCoordination", "class_i_geometric_unit_cell_info.html#aacb42b6d53097a36c6a0690817bc8d2a", null ],
+    [ "GetUnitcCellSize", "class_i_geometric_unit_cell_info.html#a2b3f517e709c0583e9773a5c8068c705", null ],
+    [ "InitCoordination", "class_i_geometric_unit_cell_info.html#a5273a2d0b24bb9ca64f0214189b1d97c", null ],
+    [ "RotateAxis", "class_i_geometric_unit_cell_info.html#a8fa4f3052ce26f9543414d3cb1d090b7", null ],
+    [ "RotateNeighbor", "class_i_geometric_unit_cell_info.html#a533a11e532cead113b79ff6cb219ec94", null ],
+    [ "SetAtomCoordination", "class_i_geometric_unit_cell_info.html#a0e7af06dc55ba07039056e70f845bc3d", null ],
+    [ "SetAtomCoordination", "class_i_geometric_unit_cell_info.html#acc3374bfdc2291d02180b9fd60fc43bd", null ],
+    [ "SetNeighborCoordination", "class_i_geometric_unit_cell_info.html#a3c6ca3228400eea0d0535c0c06158614", null ],
+    [ "SetNeighborCoordination", "class_i_geometric_unit_cell_info.html#a65efec06556a25682c864ca0dabb14f4", null ],
+    [ "SetUnitCellSize", "class_i_geometric_unit_cell_info.html#ae671af4df78ab4524c36eac7edc8f79b", null ],
+    [ "m_NeigbhorOriginSize", "class_i_geometric_unit_cell_info.html#af7e0d9802488fcd19d9f9a8cdcc9dd19", null ],
+    [ "m_UnitCellSize", "class_i_geometric_unit_cell_info.html#a6e92f0c52f04dfaf097dfbd470a15199", null ],
+    [ "m_vectAtomList_1", "class_i_geometric_unit_cell_info.html#ab300a525c2f8277f659b383ef9f3c4bf", null ],
+    [ "m_vectAtomList_2", "class_i_geometric_unit_cell_info.html#a933b1b26b05a87ab0b7e2e342feb5c5d", null ],
+    [ "m_vectNeighborRelation1To2", "class_i_geometric_unit_cell_info.html#abbef41f11721c50e5bf9620625887614", null ],
+    [ "m_vectNeighborRelation2To1", "class_i_geometric_unit_cell_info.html#a7bfd923f903e681ed2ebfe02495efa90", null ]
+];

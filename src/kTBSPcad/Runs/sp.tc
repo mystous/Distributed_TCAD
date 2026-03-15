@@ -1,0 +1,35 @@
+a_x=0.543095
+a_y=0.543095
+a_z=0.543095
+periodicity_elec=[ 0 0 0 ]
+Direction = [ 1 0 0 ]
+Geometry_Origin(1)= [ 0.0 0.0 0.0 ]
+1Geometry_Size(1)= [ 5.44 0.544 0.544 ]
+Geometry_Size(1)= [ 2.17238 2.17238 2.17238 ]
+1Geometry_Size(1)= [ 1.1 1.1 1.1 ]
+Geometry_Shape(1)= Box
+Geometry_Material(1) = Si
+Structure_type=('zb'or'cubic')= zb
+evmin= 0
+evmax= 5.0
+k_points= 1
+kx=[0 0]
+ky=[0 0]
+kz=[0 0]
+ConvCriteriaTol= 1e-8
+Max_iteration_Number= 4000
+Check_iteration_period= 100
+Find_eigenvalue_number= 5
+Wave_Function_Flag(0or1:0=No,1=Yes)= 1
+Eigenvector_Flag(0or1:0=No,1=Yes)= 1
+Save_atom_map(0or1:0=No,1=Yes)= 1
+Save_Hamiltonian(0or1:0=No,1=Yes)= 1
+Load_in_MIC=20
+
+
+neumann_bc_poisson=[ 0 0 0 ]
+CG_ConvCriteriaTol= 1e-8
+Check_CG_iteration_period= 10
+Max_CG_iteration_Number= 181
+ZBtoCB_Flag(0or1:0=No,1=Yes)= 1
+Save_contact_bias(0or1:0=No,1=Yes)= 1
